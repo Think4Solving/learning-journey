@@ -16,3 +16,7 @@ True problem-solving requires more than surface-level fixes. Instead of limiting
 
 ## 🗂️ Journey Log
 This repository serves as a transparent archive of my milestones, experiments, mistakes, and lessons learned across various fields. Each entry documents a real step forward—no matter how small.
+
+* 🚀 **[01. Starting From Zero: Building Every Step in the Open](./01-starting-from-zero.md)**
+* 🎮 **[02. Starting Is the Hardest Part: My First Two Scratch Games](./02-scratch-games.md)**
+* ⌨️ **[03. Focus Over Speed: Touch Typing Progress (9 → 16 WPM)](./03-touch-typing.md)**
