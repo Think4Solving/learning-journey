@@ -1,4 +1,4 @@
-# 🧩 05 — KangaCode Level 1 Finale: The Pattern Master
+# 🧩 05 — KangaCode Level 1 Finale: The Pattern Master 
 
 ## 🖼️ 1. Try the Puzzle First (Before the Solution)
 Can you spot the repeating loop before scrolling down?
@@ -8,7 +8,7 @@ Can you spot the repeating loop before scrolling down?
 ---
 
 ## 💬 2. The Post & Constraints
-Level 1 of **KangaCode** is officially wrapped up — and the final boss (**The Pattern Master**) wasn’t about syntax, it was about spotting the loop before over-engineering.
+Level 1 of **KangaCode** (1 of 3 levels, **145 levels** in Level 1 alone) is officially wrapped up — and the final boss (**The Pattern Master**) wasn’t about syntax, it was about spotting the loop before over-engineering.
 
 - 🔁 **Loop requirement:** Use a `for` loop to catch the repeating movement pattern
 - 🍎 **Objective:** Collect all apples while avoiding hazards/spikes
@@ -27,7 +27,7 @@ What this stage reinforced for me: AI can draft snippets fast, yet spatial debug
 ---
 
 ## 🪪 4. Level 1 Certificate (Verification)
-- 🏆 **Course:** Computer Science Level 1 Course (Python 3) — **KangaCode**
+- 🏆 **Course:** Computer Science Level 1 Course (Python 3) — **KangaCode** (145 levels in Level 1, 1 of 3 levels)
 - 🔢 **Certificate ID:** `26793528382313`
 - 📅 **Issue Date:** `20.12.2026` (December 20, 2026)
 - ✍️ **Founders:** Chieh-Hung Cheng, Lai Jiang
