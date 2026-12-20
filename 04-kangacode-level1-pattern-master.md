@@ -1,4 +1,4 @@
-# 🧩 05 — KangaCode Level 1 Finale: The Pattern Master 
+# 🧩 04 — KangaCode Level 1 Finale: The Pattern Master 
 
 ## 🖼️ 1. Try the Puzzle First (Before the Solution)
 Can you spot the repeating loop before scrolling down?
