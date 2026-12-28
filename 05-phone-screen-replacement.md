@@ -2,7 +2,7 @@
 
 - 🎬 **Context:** Time-lapse (2m 49s) of replacing a cracked smartphone screen on a repair mat.
 - 🌧️ **Audio:** Soft rain ambience (no music).
-- 🔗 **Video & Post:** [Watch on LinkedIn](YOUR_LINKEDIN_POST_URL) (`Cracked screen. 8-year-old skill.`)
+- 🔗 **Video & Post:** [Watch on LinkedIn]([YOUR_LINKEDIN_POST_URL](https://lnkd.in/p/dSetB-wp)) (`Cracked screen. 8-year-old skill.`)
 
 ## 🧩 Background
 Eight years ago, I joined a phone repair course as the youngest student in the room. While most peers aimed for fast income, I wanted to understand how hardware actually works. Today my main focus is software and systems, not repair shops, though foundational habits still hold up under pressure.
