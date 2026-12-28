@@ -17,7 +17,8 @@ True problem-solving requires more than surface-level fixes. Instead of limiting
 ## 🗂️ Journey Log
 This repository serves as a transparent archive of my milestones, experiments, mistakes, and lessons learned across various fields. Each entry documents a real step forward—no matter how small.
 
-* 🧩 [04. KangaCode Level 1 Finale: The Pattern Master ](04-kangacode-level1-pattern-master.md)
-* ⌨️ **[03. Focus Over Speed: Touch Typing Progress (9 → 16 WPM)](./03-touch-typing.md)**
-* 🎮 **[02. Starting Is the Hardest Part: My First Two Scratch Games](./02-scratch-games.md)**
-* 🚀 **[01. Starting From Zero: Building Every Step in the Open](./01-starting-from-zero.md)**
+- 🔧 **[05. Phone Screen Replacement & Compounding Skills](./05-phone-screen-replacement.md)**
+- 🧩 **[04. KangaCode Level 1 Finale: The Pattern Master](./04-kangacode-level1-pattern-master.md)**
+- ⌨️ **[03. Focus Over Speed: Touch Typing Progress (9 → 16 WPM)](./03-touch-typing.md)**
+- 🎮 **[02. Starting Is the Hardest Part: My First Two Scratch Games](./02-scratch-games.md)**
+- 🚀 **[01. Starting From Zero: Building Every Step in the Open](./01-starting-from-zero.md)**
