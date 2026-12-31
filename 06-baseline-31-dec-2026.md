@@ -2,7 +2,7 @@
 
 - 📅 **Date:** December 31, 2026
 - 📊 **Snapshot:** 48 contributions | 46 commits across 2 repositories (`code50/36088054` & `Think4Solving/learning-journey`)
-- 🔗 **LinkedIn Post:** [Read the full reflection]([LINK_TO_POST](https://lnkd.in/p/ddctvPbc))
+- 🔗 **LinkedIn Post:** [Read the full reflection]([https://lnkd.in/p/ddctvPbc])
 
 <img width="900" alt="Screenshot 2026-12-31 204931" src="https://github.com/user-attachments/assets/cbddc6ab-e3a3-450e-8636-2acc28ad4391" />
 
