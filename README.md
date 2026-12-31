@@ -17,6 +17,7 @@ True problem-solving requires more than surface-level fixes. Instead of limiting
 ## 🗂️ Journey Log
 This repository serves as a transparent archive of my milestones, experiments, mistakes, and lessons learned across various fields. Each entry documents a real step forward—no matter how small.
 
+- 🧭 **[06. Baseline (31 Dec 2026): Entering 2027 From First Principles](./06-baseline-31-dec-2026.md)**
 - 🔧 **[05. Phone Screen Replacement & Compounding Skills](./05-phone-screen-replacement.md)**
 - 🧩 **[04. KangaCode Level 1 Finale: The Pattern Master](./04-kangacode-level1-pattern-master.md)**
 - ⌨️ **[03. Focus Over Speed: Touch Typing Progress (9 → 16 WPM)](./03-touch-typing.md)**
