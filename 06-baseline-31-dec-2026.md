@@ -4,6 +4,8 @@
 - 📊 **Snapshot:** 48 contributions | 46 commits across 2 repositories (`code50/36088054` & `Think4Solving/learning-journey`)
 - 🔗 **LinkedIn Post:** [Read the full reflection](LINK_TO_POST)
 
+<img width="900" alt="Screenshot 2026-12-31 204931" src="https://github.com/user-attachments/assets/cbddc6ab-e3a3-450e-8636-2acc28ad4391" />
+
 ## 🧩 The Roadmap (From the Ground Up)
 Instead of learning from the surface down or copying code I don't understand, my 2027 plan follows the real sequence of how modern technology was built—hands-on, step by step:
 1. ⚡ **Electricity & Electronics**
